@@ -1,4 +1,5 @@
 <?php
+//Marco Rojas
 
 $servidor = "localhost";
 $usuario = "root";
